@@ -49,7 +49,7 @@ Screenshot
 
 Version
 -------
-Lubuntu ships with version 26.04.3 of KDE Partition Manager.
+Lubuntu ships with version 26.08.3 of KDE Partition Manager.
 
 How to launch
 -------------

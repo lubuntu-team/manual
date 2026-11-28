@@ -146,7 +146,7 @@ To see statistics on your document use the :guilabel:`Statistics` tab. To see ho
 
 Version
 -------
-Lubuntu ships with LibreOffice Writer version 25.8.4
+Lubuntu ships with LibreOffice Writer version 26.8.3
 
 How to Launch
 -------------

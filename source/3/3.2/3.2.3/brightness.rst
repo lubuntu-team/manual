@@ -19,7 +19,7 @@ Screenshot
 
 Version
 -------
-Lubuntu ships with 2.4.0 of Brightness. 
+Lubuntu ships with 2.5.0 of Brightness. 
 
 How to Launch
 -------------

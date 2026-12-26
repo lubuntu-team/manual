@@ -13,7 +13,7 @@ Screenshot
 
 Version
 -------
-Lubuntu ships with version 2.4.0 of LXQt Configuration Center.
+Lubuntu ships with version 2.5.0 of LXQt Configuration Center.
 
 How to Launch
 -------------

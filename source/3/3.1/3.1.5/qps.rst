@@ -33,7 +33,7 @@ Screenshot
 
 Version
 -------
-Lubuntu ships with version 2.13.0 of qps. 
+Lubuntu ships with version 2.14.0 of qps. 
 
 How to Launch
 -------------
